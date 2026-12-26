@@ -1,0 +1,30 @@
+{
+  "id": "superai-43",
+  "slug": "marktext-publisher",
+  "name_en": "SuperAI MarkPub Studio",
+  "name_zh": "SuperAI 写作发布台",
+  "version": "1.0.0",
+  "category": "docs-rendering",
+  "execution_mode": "local_bridge",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "markdown",
+    "writing",
+    "publishing",
+    "themes",
+    "blog",
+    "排版发布",
+    "技术写作",
+    "多端适配"
+  ],
+  "summary_en": "WYSIWYG Markdown writing and multi-theme typesetting studio ready for blogs, newsletters, and documentation portals.",
+  "summary_zh": "所见即所得 Markdown 写作、多主题精美排版与多平台一键同步发布工作台。",
+  "homepage": "https://superai.fan/plugins/marktext-publisher",
+  "repository": "https://github.com/superai-fan/superai-43-marktext-publisher",
+  "zero_trust_verified": true
+}
